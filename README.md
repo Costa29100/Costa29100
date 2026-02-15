@@ -1,16 +1,15 @@
-## Hi there 👋
+# 👋 Bonjour, je suis Costa - Expert en Data Scraping & Automation
 
-<!--
-**Costa29100/Costa29100** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Je transforme le web en données exploitables pour booster votre business. 🚀
 
-Here are some ideas to get you started:
+### 🛠 Compétences
+- **Web Scraping :** Extraction de données complexes (E-commerce, Annuaires, Réseaux Sociaux).
+- **Veille Concurrentielle :** Automatisation de rapports de prix et de produits.
+- **Data Cleaning :** Nettoyage et structuration de bases de données (Excel, JSON, CSV).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Mes Services sur Malt
+- Création de bots sur-mesure (Python, Selenium, BeautifulSoup).
+- Automatisation de tâches répétitives.
+- Nettoyage de fichiers de données volumineux.
+
+📫 **Contactez-moi pour votre projet !**
